@@ -1,0 +1,5 @@
+-r requirements.txt
+# Test-only: the Swiss Ephemeris is used to cross-check the KP engine. It is AGPL-licensed
+# and is not needed to run the app.
+pyswisseph>=2.10
+pytest>=8

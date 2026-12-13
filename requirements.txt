@@ -1,5 +1,11 @@
-streamlit>=1.37
+# Runtime. All packages install from pre-built wheels on Windows, macOS and Linux (Python 3.10+).
+streamlit>=1.50
 streamlit-autorefresh>=1.0.1
 pandas>=2.0
+altair>=5.0
 requests>=2.31
 python-dotenv>=1.0
+skyfield>=1.49
+numpy>=1.24
+tzdata>=2024.1        # time-zone data for Windows
+truststore>=0.9       # use the OS certificate store (works behind company proxies)
